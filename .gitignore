@@ -1,2 +1,4 @@
 .venv/
 circuits/*.png
+*.vvp
+*.vcd
